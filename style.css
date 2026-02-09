@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #7a001f, #b11226, #ff4d6d);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 25px;
+  border-radius: 18px;
+  width: 90%;
+  max-width: 330px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+button {
+  margin: 8px;
+  padding: 10px 16px;
+  border-radius: 20px;
+  border: none;
+  font-size: 16px;
+}
+
+.yes {
+  background: #c1121f;
+  color: white;
+}
+
+.no {
+  background: #6c757d;
+}
+
+/* ❤️ MANY floating hearts */
+.hearts {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.hearts span {
+  position: absolute;
+  bottom: -50px;
+  font-size: 28px;
+  animation: floatUp linear infinite;
+  opacity: 0.6;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-110vh);
+  }
+}
